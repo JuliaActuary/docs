@@ -16,6 +16,15 @@
 <url><loc>https://docs.juliaactuary.org/EconomicScenarioGenerators/stable/search/</loc></url>
 <url><loc>https://docs.juliaactuary.org/ExperienceAnalysis/stable/</loc></url>
 <url><loc>https://docs.juliaactuary.org/ExperienceAnalysis/stable/api/</loc></url>
+<url><loc>https://docs.juliaactuary.org/ExperienceAnalysis/stable/basic/</loc></url>
+<url><loc>https://docs.juliaactuary.org/ExperienceAnalysis/stable/bayesian/</loc></url>
+<url><loc>https://docs.juliaactuary.org/ExperienceAnalysis/stable/design/</loc></url>
+<url><loc>https://docs.juliaactuary.org/ExperienceAnalysis/stable/inception/</loc></url>
+<url><loc>https://docs.juliaactuary.org/ExperienceAnalysis/stable/intervals/</loc></url>
+<url><loc>https://docs.juliaactuary.org/ExperienceAnalysis/stable/migration/</loc></url>
+<url><loc>https://docs.juliaactuary.org/ExperienceAnalysis/stable/statistics/</loc></url>
+<url><loc>https://docs.juliaactuary.org/ExperienceAnalysis/stable/turing/</loc></url>
+<url><loc>https://docs.juliaactuary.org/ExperienceAnalysis/stable/within_year/</loc></url>
 <url><loc>https://docs.juliaactuary.org/FinanceCore/stable/</loc></url>
 <url><loc>https://docs.juliaactuary.org/FinanceCore/stable/migration/</loc></url>
 <url><loc>https://docs.juliaactuary.org/FinanceModels/stable/</loc></url>
